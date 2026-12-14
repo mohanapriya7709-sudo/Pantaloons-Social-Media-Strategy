@@ -45,7 +45,13 @@ See the complete project report:
 ### Note
 This is a proposed social media strategy created for internship learning purposes. It is not an officially executed Pantaloons marketing campaign.
 
-### Internship
-**CODTECH Digital Marketing Internship**
+## Internship Details
 
-**Project 2 – Social Media Strategy Plan**
+**Intern Name:** Mohana Priya D  
+**Intern ID:** CIS913  
+**Organization:** CODTECH IT Solutions Private Limited  
+**Internship Domain:** Digital Marketing  
+**Internship Duration:** 4 Weeks  
+**Internship Period:** 10 December 2026 – 07 January 2027
+
+**Internship Project:** CODTECH Digital Marketing Internship
